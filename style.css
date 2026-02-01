@@ -1,0 +1,45 @@
+body {
+  background: #111;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  text-align: centre;
+}
+
+.board {
+  width: 450px;
+  height: 450px;
+  margin: 20px auto;
+  display: grid;
+  grid-template-columns: repeat(15, 1fr);
+  grid-template-rows: repeat(15, 1fr);
+  background: #222;
+}
+
+.cell {
+  border: 1px solid #333;
+  position: relative;
+}
+
+.safe {
+  background: #444;
+}
+
+.token {
+  width: 70%;
+  height: 70%;
+  border-radius: 50%;
+  cursor: pointer;
+  margin: auto;
+}
+
+.red { background: red; }
+.green { background: green; }
+.blue { background: blue; }
+.yellow { background: yellow; }
+.violet { background: violet; }
+.orange { background: orange; }
+
+.dice {
+  margin: 10px;
+  font-size: 1.5rem;
+}

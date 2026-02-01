@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Classic Ludo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Classic Ludo</h1>
+
+<select id="playerCount">
+  <option value="4">4 Players</option>
+  <option value="5">5 Players</option>
+  <option value="6">6 Players</option>
+</select>
+<button onclick="startGame()">Start</button>
+
+<h2 id="status"></h2>
+
+<div class="dice">
+  <button onclick="rollDice()">Roll Dice</button>
+  <span id="diceValue">🎲</span>
+</div>
+
+<div id="board" class="board"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
